@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website planning document for Temple Atlas, a responsive worldwide temple gallery.">
+  <meta name="author" content="Emmanuel Oduh">
+  <title>Temple Atlas | Website Planning Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/siteplan.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img">
+          <path d="M12 25 32 10l20 15v4H12z"></path>
+          <path d="M17 29h30v5H17zM22 34h5v17h-5zM37 34h5v17h-5zM12 52h40v5H12z"></path>
+          <path d="M29 20h6v8h-6z"></path>
+        </svg>
+      </div>
+      <div>
+        <p class="eyebrow">WDD131 · WEBSITE PLANNING DOCUMENT</p>
+        <h1>Temple Atlas</h1>
+        <p class="tagline">A worldwide guide to temples and their stories</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="plan-section" aria-labelledby="site-name-heading">
+      <h2 id="site-name-heading">1. Site Name</h2>
+      <p><strong>Temple Atlas</strong> is a name that combines the idea of a world map with a collection of meaningful places. It communicates that visitors can explore temples from different countries and regions in one organized gallery. The name is short, memorable, and broad enough to support more locations as the collection grows.</p>
+      <p><strong>Possible domain:</strong> <code>templeatlas.org</code> (suggested name only; domain availability has not been checked).</p>
+      <p><strong>Logo concept:</strong> A simple temple silhouette inside a circular mark. The symbol will appear beside the site name in the header and provide a consistent visual identity.</p>
+    </section>
+
+    <section class="plan-section" aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">2. Site Purpose</h2>
+      <p>Temple Atlas is an educational gallery that helps visitors discover temples around the world. The website will present temple photographs and useful facts such as each temple's name, location, dedication date, and size. Visitors will be able to browse the collection and use filters to find temples by age or building size. The site is designed to make the information easy to explore on phones, tablets, and desktop computers.</p>
+      <p><strong>Target audience:</strong> Students, families, travelers, and anyone interested in learning about temples and the places where they are located.</p>
+    </section>
+
+    <section class="plan-section" aria-labelledby="scenarios-heading">
+      <h2 id="scenarios-heading">3. Scenarios</h2>
+      <ul>
+        <li>Which temples are located in Nigeria and other African countries?</li>
+        <li>How can I find the oldest temples or compare temples by their size?</li>
+        <li>Where can I see a temple's location, dedication date, and photograph?</li>
+      </ul>
+    </section>
+
+    <section class="plan-section" aria-labelledby="colors-heading">
+      <h2 id="colors-heading">4. Color Schema</h2>
+      <p>The palette uses deep blue for trust and structure, a warm ivory background for comfortable reading, and a muted gold accent to highlight important interface elements.</p>
+      <div class="swatches">
+        <article class="swatch">
+          <div class="swatch-color navy"></div>
+          <div class="swatch-info"><strong>#17324D</strong><span>Header, footer, main headings</span></div>
+        </article>
+        <article class="swatch">
+          <div class="swatch-color ivory"></div>
+          <div class="swatch-info"><strong>#F7F4ED</strong><span>Page background and content areas</span></div>
+        </article>
+        <article class="swatch">
+          <div class="swatch-color gold"></div>
+          <div class="swatch-info"><strong>#C69A3A</strong><span>Buttons, links, borders, highlights</span></div>
+        </article>
+        <article class="swatch">
+          <div class="swatch-color ink"></div>
+          <div class="swatch-info"><strong>#263238</strong><span>Paragraph text and labels</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="type-heading">
+      <h2 id="type-heading">5. Typography</h2>
+      <div class="type-sample">
+        <div>
+          <h3 class="display-sample">Playfair Display</h3>
+          <p><strong>Use:</strong> Main page titles and section headings. Its distinctive letterforms give the site a calm, editorial character.</p>
+        </div>
+        <div>
+          <p class="body-sample">DM Sans — The quick brown fox explores the world.</p>
+          <p><strong>Use:</strong> Navigation, paragraphs, buttons, captions, and temple facts. It remains clear and readable at small screen sizes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="wireframes-heading">
+      <h2 id="wireframes-heading">6. Wireframes</h2>
+      <p>These simple wireframes show the planned home page structure. The desktop layout uses a horizontal navigation bar and a multi-column gallery. The mobile layout stacks the same content vertically for easier scrolling.</p>
+
+      <div class="wireframe-grid">
+        <article class="wireframe-card">
+          <h3>Mobile view</h3>
+          <div class="wireframe mobile-wireframe" aria-label="Mobile home page wireframe">
+            <div class="wf-header">LOGO + TEMPLE ATLAS</div>
+            <div class="wf-menu">MENU ☰</div>
+            <div class="wf-hero">WELCOME / INTRODUCTION</div>
+            <div class="wf-filter">FILTER BUTTONS</div>
+            <div class="wf-card">TEMPLE IMAGE<br>Temple name + facts</div>
+            <div class="wf-card">TEMPLE IMAGE<br>Temple name + facts</div>
+            <div class="wf-card">TEMPLE IMAGE<br>Temple name + facts</div>
+            <div class="wf-footer">FOOTER + REFERENCES</div>
+          </div>
+        </article>
+
+        <article class="wireframe-card">
+          <h3>Desktop view</h3>
+          <div class="wireframe desktop-wireframe" aria-label="Desktop home page wireframe">
+            <div class="wf-header">LOGO + TEMPLE ATLAS <span>NAVIGATION LINKS</span></div>
+            <div class="wf-hero">WELCOME / INTRODUCTION / FEATURED TEMPLE</div>
+            <div class="wf-filter">FILTER BUTTONS / SEARCH</div>
+            <div class="wf-gallery">
+              <div class="wf-card">IMAGE<br>Temple facts</div>
+              <div class="wf-card">IMAGE<br>Temple facts</div>
+              <div class="wf-card">IMAGE<br>Temple facts</div>
+            </div>
+            <div class="wf-footer">FOOTER + REFERENCES</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="pages-heading">
+      <h2 id="pages-heading">7. Planned Website Pages</h2>
+      <ul>
+        <li><strong>Home:</strong> Introduction, featured temples, and a preview of the collection.</li>
+        <li><strong>Temple Gallery:</strong> A searchable/filterable collection of temple cards with photographs and key facts.</li>
+        <li><strong>About:</strong> The purpose of the project, how information is organized, and a visitor contact form.</li>
+      </ul>
+    </section>
+
+    <section class="plan-section" aria-labelledby="functionality-heading">
+      <h2 id="functionality-heading">8. Planned JavaScript Functionality</h2>
+      <p>JavaScript will make the gallery interactive. Temple information will be stored in an array of objects. Functions will create temple cards, filter the collection, respond to user events, and save a visitor's preferred view in localStorage. The implementation will use DOM selection and updates, event listeners, conditional statements, array methods, and template literals.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Temple Atlas · WDD131 Website Planning Document</p>
+    <p><a href="references.html">References</a> — the completed website will include a separate page listing image and information sources.</p>
+  </footer>
+</body>
+</html>

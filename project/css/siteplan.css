@@ -1,0 +1,311 @@
+/* Temple Atlas site plan styles */
+:root {
+  --navy: #17324D;
+  --ivory: #F7F4ED;
+  --gold: #C69A3A;
+  --ink: #263238;
+  --white: #FFFFFF;
+  --line: #D8D2C5;
+  --muted: #5B6670;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --body-font: "DM Sans", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--body-font);
+  line-height: 1.65;
+}
+
+.site-header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 2.25rem max(1.25rem, calc((100% - 1100px) / 2));
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--ivory);
+}
+
+.brand-mark svg {
+  width: 48px;
+  fill: var(--navy);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #E9D9B4;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0.15rem 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.tagline {
+  margin: 0;
+  color: #F1EBDD;
+}
+
+.page-content {
+  width: min(100% - 2rem, 1100px);
+  margin: 2.5rem auto;
+}
+
+.plan-section {
+  margin-bottom: 2.5rem;
+}
+
+.plan-section h2 {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 4px solid var(--gold);
+  color: var(--navy);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.plan-section p,
+.plan-section li {
+  font-size: 1.05rem;
+}
+
+.plan-section ul {
+  padding-left: 1.5rem;
+}
+
+code {
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background: #E9E2D2;
+  color: var(--navy);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.swatch {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--white);
+}
+
+.swatch-color {
+  height: 75px;
+}
+
+.navy { background: var(--navy); }
+.ivory { background: var(--ivory); border-bottom: 1px solid var(--line); }
+.gold { background: var(--gold); }
+.ink { background: var(--ink); }
+
+.swatch-info {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.65rem;
+}
+
+.swatch-info span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.type-sample {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.display-sample {
+  margin-bottom: 0.25rem;
+  color: var(--navy);
+  font-size: 1.8rem;
+}
+
+.body-sample {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.wireframe-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.5fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.wireframe-card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.wireframe-card h3 {
+  margin-top: 0;
+  color: var(--navy);
+}
+
+.wireframe {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border: 2px dashed #A7A095;
+  background: #FAF9F5;
+  color: var(--navy);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.wf-header,
+.wf-menu,
+.wf-hero,
+.wf-filter,
+.wf-card,
+.wf-footer {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 0.5rem;
+  border: 1px solid #B9B2A5;
+  background: #EEE9DE;
+}
+
+.wf-header {
+  background: #DCE4E9;
+}
+
+.wf-hero {
+  min-height: 90px;
+  background: #E8DFC9;
+}
+
+.wf-filter {
+  background: #F1E4C5;
+}
+
+.wf-card {
+  min-height: 105px;
+  background: #E2E7E2;
+}
+
+.wf-footer {
+  background: #DCE4E9;
+}
+
+.mobile-wireframe {
+  width: min(100%, 230px);
+  margin: 0 auto;
+}
+
+.desktop-wireframe .wf-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wf-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.wf-gallery .wf-card {
+  min-height: 130px;
+}
+
+.site-footer {
+  padding: 1.5rem 1rem;
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0.25rem;
+}
+
+.site-footer a {
+  color: #F2D58F;
+  font-weight: 700;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    padding: 1.5rem 1rem;
+  }
+
+  .brand {
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .brand-mark {
+    flex-basis: 58px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .brand-mark svg {
+    width: 38px;
+  }
+
+  .swatches {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .type-sample,
+  .wireframe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .desktop-wireframe .wf-header {
+    display: grid;
+  }
+
+  .wf-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .wf-gallery .wf-card {
+    min-height: 75px;
+  }
+}
