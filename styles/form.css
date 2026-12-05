@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #18352f; background: #edf3f1; line-height: 1.5; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+header, footer { background: #16483e; color: white; text-align: center; padding: 1rem; }
+h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2.2rem); }
+main { width: min(100% - 2rem, 640px); margin: 2rem auto; flex: 1; }
+form, .confirmation { background: white; padding: clamp(1rem, 4vw, 2rem); border: 1px solid #cbdad5; border-radius: 12px; box-shadow: 0 4px 16px #18352f12; }
+.intro { margin-top: 0; color: #445e56; }
+form > label, legend { font-weight: bold; }
+form > label { display: block; margin: 1.25rem 0 .4rem; }
+select, input[type="date"], input[type="text"], textarea { display: block; width: 100%; min-height: 48px; border: 1px solid #71877f; border-radius: 6px; padding: .75rem; font: inherit; color: inherit; background: #f9fbfa; }
+textarea { resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 1.5rem 0; min-width: 0; }
+legend { padding: 0; }
+.hint { color: #52655e; font-size: .9rem; font-weight: normal; margin: 0 0 .5rem; }
+.ratings { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: .25rem; margin-top: .65rem; }
+.ratings label { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .5rem 0; border: 1px solid #cbdad5; border-radius: 6px; color: #895500; font-size: clamp(.53rem, 2.3vw, .95rem); cursor: pointer; }
+.ratings span { color: #18352f; font-size: 1rem; }
+.ratings label:has(input:checked) { background: #d8eee6; border-color: #16483e; }
+input[type="checkbox"], input[type="radio"] { accent-color: #16483e; width: 20px; height: 20px; margin: .25rem; }
+.check { display: flex; align-items: center; gap: .5rem; min-height: 44px; cursor: pointer; }
+input[type="submit"], .button { display: block; width: 100%; border: 0; border-radius: 6px; background: #16483e; color: white; font: inherit; font-weight: bold; padding: .9rem; text-align: center; text-decoration: none; cursor: pointer; margin-top: 1.5rem; }
+input[type="submit"]:hover, .button:hover { background: #236653; }
+:focus-visible { outline: 3px solid #b97200; outline-offset: 3px; }
+.confirmation { text-align: center; }
+.counter { display: flex; flex-direction: column; background: #edf3f1; border-radius: 8px; padding: 1rem; margin: 1.5rem 0; }
+.counter strong { font-size: 2.5rem; }
+footer p { margin: .25rem; }
+#lastModified { font-size: .85rem; }
