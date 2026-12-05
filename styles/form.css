@@ -27,3 +27,61 @@ input[type="submit"]:hover, .button:hover { background: #236653; }
 .counter strong { font-size: 2.5rem; }
 footer p { margin: .25rem; }
 #lastModified { font-size: .85rem; }
+
+/* Responsive design for mobile screens */
+@media screen and (max-width: 600px) {
+    main {
+        width: 95%;
+        margin: 1rem auto;
+    }
+
+    form,
+    .confirmation {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .ratings {
+        gap: 4px;
+    }
+
+    .ratings label {
+        font-size: 0.65rem;
+    }
+
+    footer {
+        font-size: 0.85rem;
+    }
+}
+
+/* Responsive design for desktop screens */
+@media screen and (min-width: 768px) {
+    main {
+        max-width: 640px;
+        margin: 2rem auto;
+    }
+
+    form,
+    .confirmation {
+        padding: 2rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .ratings {
+        gap: 10px;
+    }
+
+    .ratings label {
+        font-size: 1rem;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+}
