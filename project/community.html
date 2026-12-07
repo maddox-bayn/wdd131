@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore study sessions, save a local RSVP, and share a learning resource in your browser.">
+  <title>Community and events | Otukpo Tech Hub</title>
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true">&gt;_</span> Otukpo Tech Hub</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="resources.html">Resources</a><a href="community.html" aria-current="page">Community</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<p class="label eyebrow">Community &amp; events</p><h1>Learn <em>together.</em></h1>
+<p class="lead">Bring a question, practise a skill, or share a resource with the Otukpo learning community.</p>
+<div class="community-grid"><section><h2>Study sessions</h2><p class="intro">Illustrative school-project schedule. All times are West Africa Time (WAT).</p><div id="events"></div>
+<form id="rsvp" class="panel"><h2>Save an RSVP</h2><p>Keep a reminder in this browser. These sessions are examples.</p>
+<label for="session">Study session</label><select id="session" name="session" required><option value="">Choose a session</option></select>
+<button type="submit">Save my RSVP</button><p role="status" id="rsvp-status"></p></form></section>
+<section><form id="suggest" class="panel"><h2>Share a resource</h2><p>Add a free learning resource to this browser’s directory. All fields are required.</p>
+<label for="title">Resource title</label><input id="title" name="title" maxlength="90" required>
+<label for="url">Website address</label><input id="url" name="url" type="url" placeholder="https://example.org" required>
+<label for="topic">Category</label><select id="topic" name="topic"><option>Web Development</option><option>Backend/Python</option><option>Career &amp; Git</option><option>Developer Tools</option><option>Local Communities</option></select><label for="difficulty">Skill level</label><select id="difficulty" name="difficulty"><option>Beginner</option><option>Intermediate</option><option>All levels</option></select>
+<label for="description">What can someone learn?</label><textarea id="description" name="description" maxlength="250" rows="3" required></textarea>
+<button type="submit">Add resource</button><p id="suggest-status" role="status"></p><a href="resources.html">Open resource directory</a></form></section></div>
+
+<noscript><p>Enable JavaScript to view sessions, browse the directory, and save your choices.</p></noscript>
+</main>
+<footer><div class="wrap bar"><strong>Otukpo Tech Hub</strong><span>Otukpo · Benue State, Nigeria</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Filter free tutorials, tools and local developer communities, and bookmark your favourites.">
+  <title>Learning resources | Otukpo Tech Hub</title>
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true">&gt;_</span> Otukpo Tech Hub</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="resources.html" aria-current="page">Resources</a><a href="community.html">Community</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<p class="label eyebrow">Learning directory</p><h1>Resource <em>library.</em></h1><p class="lead">Find a tutorial for your next skill, a tool for your next build, or a community to learn with.</p>
+<form id="filters" class="panel filters" aria-label="Filter resources"><div><label for="category">Category</label><select id="category" name="category"><option value="">Every category</option><option>Web Development</option><option>Backend/Python</option><option>Career &amp; Git</option><option>Developer Tools</option><option>Local Communities</option></select></div><div><label for="level">Skill level</label><select id="level" name="level"><option value="">Every level</option><option>Beginner</option><option>Intermediate</option><option>All levels</option></select></div><label class="check"><input type="checkbox" id="saved"> Bookmarked only</label><button class="light" type="reset">Reset filters</button></form>
+<p id="count" role="status"></p><div class="cards" id="catalog"></div>
+
+<noscript><p>Enable JavaScript to view sessions, browse the directory, and save your choices.</p></noscript>
+</main>
+<footer><div class="wrap bar"><strong>Otukpo Tech Hub</strong><span>Otukpo · Benue State, Nigeria</span></div></footer>
+</body>
+</html>
